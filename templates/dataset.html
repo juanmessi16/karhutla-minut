@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block title %}Dataset{% endblock %}
+{% block content %}
+<h1>Kualitas Dataset &amp; Preprocessing</h1>
+<p class="muted">Sumber: <code>data/dataset_karhutla.csv</code> (data dummy historis, sengaja disisipi data kotor). Hasil bersih: <code>data/dataset_bersih.csv</code>. Dataset bersih dipakai pada keputusan: konteks historis di sekitar titik laporan (Explainable AI). <a class="btn sec" href="/dataset?reprocess=1">Proses ulang</a></p>
+{% if rep %}
+<div class="grid g5"><div class="card stat"><b>{{ rep.baris_awal }}</b>baris awal</div><div class="card stat"><b>{{ rep.baris_bersih }}</b>baris bersih</div>
+<div class="card stat"><b>{{ rep.baris_ditolak }}</b>ditolak</div><div class="card stat"><b>{{ rep.persen_lolos }}%</b>lolos</div></div>
+<div class="card"><h3>Langkah preprocessing</h3><table><tr><th>Langkah / aturan</th><th>Jumlah baris terdampak</th></tr>
+{% for s in rep.langkah %}<tr><td>{{ s.langkah }}</td><td>{{ s.jumlah }}</td></tr>{% endfor %}</table>
+<p class="muted">Aturan kunci: koordinat valid hanya jika berada di bounding box Minut dan di luar zona Kota Manado &amp; Bitung → selain itu ditandai <i>out of bounds</i>.</p></div>
+<div class="card"><h3>Sebaran keparahan (data bersih)</h3>{% for k,v in sev.items() %}<span class="badge" style="background:#475569">{{ k }}: {{ v }}</span> {% endfor %}</div>
+<div class="card"><h3>Baris yang ditolak</h3><table><tr><th>ID</th><th>Lat</th><th>Lon</th><th>Deskripsi</th><th>Alasan</th></tr>
+{% for r in rejected %}<tr><td>{{ r.id_laporan }}</td><td>{{ r.latitude }}</td><td>{{ r.longitude }}</td><td>{{ r.deskripsi_pelapor }}</td><td>{{ r.alasan_ditolak }}</td></tr>{% endfor %}</table></div>
+<div class="card"><h3>Contoh data bersih (10 baris)</h3><table><tr><th>ID</th><th>Waktu</th><th>Lat</th><th>Lon</th><th>Keparahan</th><th>Status</th></tr>
+{% for r in clean %}<tr><td>{{ r.id_laporan }}</td><td>{{ r.timestamp }}</td><td>{{ r.latitude }}</td><td>{{ r.longitude }}</td><td>{{ r.tingkat_keparahan }}</td><td>{{ r.status_validasi }}</td></tr>{% endfor %}</table></div>
+{% else %}<div class="warn">Dataset belum ada. Jalankan <code>python scripts/generate_dataset.py</code>.</div>{% endif %}
+{% endblock %}

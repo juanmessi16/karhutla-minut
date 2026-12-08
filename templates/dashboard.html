@@ -1,0 +1,44 @@
+{% extends "base.html" %}{% block title %}Dashboard Damkar{% endblock %}
+{% block content %}
+<h1>Command Center – Damkar Minahasa Utara</h1>
+<p class="muted">Halaman otomatis memuat ulang saat ada laporan baru. <a href="/api/reports">JSON</a></p>
+{% for r in open_alerts %}
+<div class="alert"><b>🚨 ALERT MERAH #{{ r.id }}</b> – {{ r.created_at }} – {{ r.nearest_place_m|round|int }} m dari {{ r.nearest_place }} ({{ '%.5f'|format(r.lat) }}, {{ '%.5f'|format(r.lon) }})
+<div class="xai">{{ r.xai_text }}</div><div class="rec"><b>Rekomendasi:</b> {{ r.recommendation }}</div>
+<form method="post" action="/api/report/{{ r.id }}/handled"><button>✔ Tandai sudah ditangani</button></form></div>
+{% endfor %}
+    <div class="grid g5">
+        <div class="card">
+            <h3>Kegagalan AI</h3>
+            <p class="muted">Lihat analisis kegagalan AI dan mitigasi yang telah diimplementasikan.</p>
+            <a href="/kegagalan-ai" class="button">Lihat Kegagalan AI</a>
+        </div>
+
+{% for k in ['ALERT_MERAH','ALERT_KUNING','MONITOR','TINJAU_MANUAL','DITOLAK_AI','DI_LUAR_WILAYAH'] %}
+<div class="card stat"><b>{{ counts.get(k,0) }}</b><span class="badge b-{{ k }}">{{ labels[k] }}</span></div>{% endfor %}</div>
+<div class="card map"><h3>Peta Titik Api</h3>{{ map_html|safe }}</div>
+<div class="card"><h3>Daftar Laporan Masuk</h3>
+{% if not reports %}<p class="muted">Belum ada laporan.</p>{% endif %}
+<table><tr><th>ID</th><th>Waktu</th><th>Lokasi</th><th>Status</th><th>Keparahan</th><th>Foto</th><th>Detail</th><th>Aksi</th></tr>
+{% for r in reports %}<tr>
+<td>#{{ r.id }}</td><td>{{ r.created_at.replace('T',' ') }}</td>
+<td>{% if r.lat is not none %}{{ '%.5f'|format(r.lat) }}, {{ '%.5f'|format(r.lon) }}<br><span class="muted">{{ r.nearest_place }}{% if r.nearest_place_m %} ({{ r.nearest_place_m|round|int }} m){% endif %}</span>{% else %}-{% endif %}</td>
+<td><span class="badge b-{{ r.final_status }}">{{ labels.get(r.final_status, r.final_status) }}</span>{% if r.notified %}<br><span class="muted">📨 diteruskan</span>{% endif %}</td>
+<td>{{ r.severity }}<br><span class="muted">conf {{ r.confidence|pct }}</span></td>
+<td>{% if r.image_path %}<a href="/static/{{ r.image_path }}" target="_blank"><img class="thumb" src="/static/{{ r.image_path }}"></a>{% endif %}</td>
+<td><details><summary>XAI &amp; rekomendasi</summary>
+<p class="muted">“{{ r.description or '-' }}” – {{ r.reporter_name or 'anonim' }} {{ r.phone }}</p>
+<div class="xai"><b>Explainable AI:</b> {{ r.xai_text }}</div>
+<div class="rec"><b>Rekomendasi:</b> {{ r.recommendation }}</div></details></td>
+        <td>
+            <form method="post" action="/api/report/{{ r.id }}/delete" style="display:inline;">
+                <button onclick="return confirm('Yakin hapus laporan #{{ r.id }}?');">🗑️ Hapus</button>
+            </form>
+            <form method="post" action="/api/report/{{ r.id }}/handled" style="display:inline;">
+                <button>✔ Tandai sudah ditangani</button>
+            </form>
+        </td></tr>{% endfor %}</table></div>
+<script>let last={{ max_id }};
+setInterval(async()=>{try{const j=await (await fetch('/api/summary')).json();if(j.max_id>last)location.reload()}catch(e){}},8000);
+{% if open_alerts %}try{const c=new AudioContext(),o=c.createOscillator();o.connect(c.destination);o.frequency.value=880;o.start();setTimeout(()=>o.stop(),350)}catch(e){}{% endif %}</script>
+{% endblock %}

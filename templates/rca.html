@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block title %}RCA & Fishbone{% endblock %}
+{% block content %}
+<h1>Root Cause Analysis &amp; Fishbone Diagram</h1>
+<div class="card"><h3>Pernyataan masalah</h3><p><b>Respons Damkar terhadap laporan karhutla di Minahasa Utara terlambat dan tidak efisien.</b></p>
+<p class="muted">Catatan: penyebab di bawah adalah hipotesis awal berbasis literatur &amp; pengamatan umum; validasi lewat wawancara Damkar/BPBD Minut dan data lapangan.</p></div>
+<div class="card"><h3>5 Whys</h3><ol>
+<li><b>Mengapa respons terlambat?</b> Armada baru berangkat setelah lokasi dan keparahan dipastikan.</li>
+<li><b>Mengapa verifikasi lama?</b> Laporan via telepon bersifat verbal, tanpa foto, tanpa koordinat, sehingga operator harus menelepon balik dan bertanya arah.</li>
+<li><b>Mengapa tanpa foto &amp; koordinat?</b> Tidak ada kanal pelaporan terstruktur yang menangkap GPS, waktu, dan bukti visual otomatis.</li>
+<li><b>Mengapa operator tidak bisa menyaring cepat?</b> Tidak ada triase otomatis; laporan palsu/iseng dan laporan ganda bercampur dengan laporan nyata.</li>
+<li><b>Akar masalah:</b> Tidak adanya sistem pelaporan terpusat berbasis lokasi + triase AI yang dapat dijelaskan (explainable) untuk Damkar Minut.</li></ol></div>
+<div class="card"><h3>Fishbone Diagram</h3><div style="overflow-x:auto"><img class="full" style="min-width:900px" src="{{ url_for('static', filename='fishbone.svg') }}" alt="Fishbone"></div></div>
+<div class="card"><h3>Dari akar masalah ke solusi sistem</h3><table><tr><th>Akar penyebab</th><th>Fitur sistem</th></tr>
+<tr><td>Lokasi tidak presisi</td><td>GPS otomatis (navigator.geolocation) + validasi wilayah Minut</td></tr>
+<tr><td>Laporan palsu / iseng</td><td>Analisis foto &amp; teks oleh Gemini, cek EXIF GPS, flag foto palsu</td></tr>
+<tr><td>Verifikasi manual lama</td><td>Triase otomatis: ALERT MERAH/KUNING/MONITOR/TINJAU MANUAL + XAI</td></tr>
+<tr><td>Laporan ganda</td><td>Korobrasi laporan dalam radius 500 m / 30 menit</td></tr>
+<tr><td>Tidak ada dashboard</td><td>Command Center + peta titik api + notifikasi WhatsApp</td></tr></table></div>
+{% endblock %}

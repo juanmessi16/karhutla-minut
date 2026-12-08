@@ -1,0 +1,119 @@
+id_laporan,tanggal,waktu,latitude,longitude,kecamatan,deskripsi_pelapor,tingkat_keparahan,status_validasi,timestamp
+LP-0025,2025-07-01,02:25:00,1.452355,124.932696,Talawaan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-07-01 02:25:00
+LP-0032,2025-07-01,13:19:00,1.432044,124.984301,Airmadidi,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-07-01 13:19:00
+LP-0116,2025-07-02,18:51:00,1.503482,124.950484,Dimembe,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-07-02 18:51:00
+LP-0108,2025-07-04,03:07:00,1.610458,124.821631,Wori,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-07-04 03:07:00
+LP-0002,2025-07-05,01:01:00,1.46036,125.003121,Kalawat,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-07-05 01:01:00
+LP-0007,2025-07-06,22:34:00,1.461576,124.933192,Talawaan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-07-06 22:34:00
+LP-0096,2025-07-07,18:53:00,1.606645,124.988272,Kauditan,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-07-07 18:53:00
+LP-0071,2025-07-08,07:03:00,1.460069,125.049488,Lereng Klabat,"Terlihat api di lereng bukit, asap sedang",Sedang,Palsu,2025-07-08 07:03:00
+LP-0084,2025-07-09,17:16:00,1.350506,125.056802,Kema,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-07-09 17:16:00
+LP-0021,2025-07-11,02:55:00,1.482641,124.969119,Talawaan,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Valid,2025-07-11 02:55:00
+LP-0031,2025-07-12,08:04:00,1.465838,125.016125,Lereng Klabat,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-07-12 08:04:00
+LP-0029,2025-07-14,08:29:00,1.602177,124.778411,Wori,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-07-14 08:29:00
+LP-0042,2025-07-14,18:53:00,1.566905,124.962638,Kauditan,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-07-14 18:53:00
+LP-0020,2025-07-15,12:23:00,1.6199,124.788451,Wori,"Api di semak belukar, asap putih cukup banyak",Sedang,Belum Diverifikasi,2025-07-15 12:23:00
+LP-0119,2025-07-18,02:22:00,1.4841,125.028197,Lereng Klabat,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-07-18 02:22:00
+LP-0014,2025-07-18,17:23:00,1.480231,124.964444,Talawaan,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-07-18 17:23:00
+LP-0081,2025-07-21,10:37:00,1.447941,124.985717,Kalawat,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Valid,2025-07-21 10:37:00
+LP-0110,2025-07-24,19:58:00,1.69514,125.077524,Likupang,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-07-24 19:58:00
+LP-0093,2025-07-25,10:46:00,1.471435,124.960488,Talawaan,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-07-25 10:46:00
+LP-0080,2025-07-28,15:52:00,1.492414,124.977067,Kalawat,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-07-28 15:52:00
+LP-0105,2025-07-29,22:06:00,1.360625,125.045689,Kema,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-07-29 22:06:00
+LP-0104,2025-07-30,09:01:00,1.680005,125.052895,Likupang,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Palsu,2025-07-30 09:01:00
+LP-0026,2025-07-31,09:30:00,1.582854,124.777939,Wori,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-07-31 09:30:00
+LP-0087,2025-08-01,02:57:00,1.577048,124.995029,Kauditan,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-08-01 02:57:00
+LP-0079,2025-08-01,06:48:00,1.42228,124.971313,Airmadidi,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Palsu,2025-08-01 06:48:00
+LP-0054,2025-08-03,01:18:00,1.516074,124.943713,Dimembe,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-08-03 01:18:00
+LP-0037,2025-08-03,06:58:00,1.455551,125.019237,Lereng Klabat,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-08-03 06:58:00
+LP-0102,2025-08-03,22:32:00,1.459595,124.95208,Talawaan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-08-03 22:32:00
+LP-0086,2025-08-04,21:01:00,1.46899,125.03231,Lereng Klabat,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Palsu,2025-08-04 21:01:00
+LP-0001,2025-08-05,08:21:00,1.490588,125.007602,Kalawat,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-08-05 08:21:00
+LP-0120,2025-08-06,10:11:00,1.584795,124.989596,Kauditan,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Palsu,2025-08-06 10:11:00
+LP-0095,2025-08-07,07:45:00,1.464536,125.009481,Kalawat,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-08-07 07:45:00
+LP-0034,2025-08-10,01:57:00,1.465307,125.058463,Lereng Klabat,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-08-10 01:57:00
+LP-0111,2025-08-11,22:52:00,1.579649,124.794699,Wori,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-08-11 22:52:00
+LP-0004,2025-08-13,09:29:00,1.547433,124.920196,Dimembe,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-08-13 09:29:00
+LP-0085,2025-08-16,21:41:00,1.473984,124.976179,Kalawat,"Api di semak belukar, asap putih cukup banyak",Sedang,Belum Diverifikasi,2025-08-16 21:41:00
+LP-0006,2025-08-18,02:41:00,1.496164,125.004111,Kalawat,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-08-18 02:41:00
+LP-0077,2025-08-18,09:29:00,1.619915,124.785136,Wori,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Palsu,2025-08-18 09:29:00
+LP-0074,2025-08-19,11:28:00,1.381926,125.068967,Kema,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-08-19 11:28:00
+LP-0064,2025-08-19,16:52:00,1.455903,124.957505,Talawaan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-08-19 16:52:00
+LP-0070,2025-08-19,23:41:00,1.502837,124.924892,Dimembe,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-08-19 23:41:00
+LP-0052,2025-08-21,11:12:00,1.389165,125.0034,Airmadidi,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-08-21 11:12:00
+LP-0112,2025-08-21,18:46:00,1.555284,124.965144,Kauditan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-08-21 18:46:00
+LP-0091,2025-08-21,23:36:00,1.486238,124.989141,Kalawat,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-08-21 23:36:00
+LP-0058,2025-08-22,11:08:00,1.454439,125.010937,Lereng Klabat,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-08-22 11:08:00
+LP-0101,2025-08-24,10:25:00,1.553614,125.007607,Kauditan,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-08-24 10:25:00
+LP-0015,2025-08-24,20:21:00,1.512897,124.959767,Dimembe,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Valid,2025-08-24 20:21:00
+LP-0017,2025-08-25,05:23:00,1.627229,124.822551,Wori,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-08-25 05:23:00
+LP-0060,2025-08-25,19:47:00,1.569335,124.976507,Kauditan,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-08-25 19:47:00
+LP-0040,2025-08-26,18:32:00,1.606701,124.829234,Wori,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-08-26 18:32:00
+LP-0115,2025-08-26,23:50:00,1.491732,124.937801,Dimembe,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-08-26 23:50:00
+LP-0024,2025-08-27,04:07:00,1.635122,125.001683,Likupang,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Valid,2025-08-27 04:07:00
+LP-0008,2025-08-28,21:41:00,1.456159,124.988316,Kalawat,Api unggun kecil di pinggir kebun,Rendah,Palsu,2025-08-28 21:41:00
+LP-0076,2025-08-29,06:12:00,1.365164,125.048466,Kema,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-08-29 06:12:00
+LP-0066,2025-08-29,22:47:00,1.674714,125.025384,Likupang,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-08-29 22:47:00
+LP-0118,2025-08-30,08:19:00,1.355786,125.047624,Kema,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Valid,2025-08-30 08:19:00
+LP-0027,2025-08-30,13:53:00,1.637754,125.034484,Likupang,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-08-30 13:53:00
+LP-0022,2025-08-30,18:45:00,1.52166,124.936396,Dimembe,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-08-30 18:45:00
+LP-0063,2025-08-30,20:51:00,1.38937,124.981866,Airmadidi,Api unggun kecil di pinggir kebun,Rendah,Palsu,2025-08-30 20:51:00
+LP-0098,2025-08-31,03:53:00,1.574042,124.954445,Kauditan,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Palsu,2025-08-31 03:53:00
+LP-0094,2025-08-31,09:26:00,1.489064,124.950985,Talawaan,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-08-31 09:26:00
+LP-0033,2025-09-01,05:17:00,1.449762,125.006809,Lereng Klabat,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-09-01 05:17:00
+LP-0088,2025-09-02,11:05:00,1.358485,125.071913,Kema,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-09-02 11:05:00
+LP-0012,2025-09-02,13:30:00,1.608571,124.778572,Wori,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Belum Diverifikasi,2025-09-02 13:30:00
+LP-0018,2025-09-03,03:37:00,1.454607,125.041637,Lereng Klabat,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Belum Diverifikasi,2025-09-03 03:37:00
+LP-0039,2025-09-03,09:03:00,1.467341,124.971127,Kalawat,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-09-03 09:03:00
+LP-0107,2025-09-03,18:25:00,1.353218,125.041594,Kema,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-09-03 18:25:00
+LP-0055,2025-09-04,03:56:00,1.373064,125.050189,Kema,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-09-04 03:56:00
+LP-0075,2025-09-07,00:55:00,1.525514,124.93978,Dimembe,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Belum Diverifikasi,2025-09-07 00:55:00
+LP-0013,2025-09-07,08:58:00,1.467137,124.953341,Talawaan,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-09-07 08:58:00
+LP-0078,2025-09-08,01:46:00,1.657997,125.052012,Likupang,Api unggun kecil di pinggir kebun,Rendah,Belum Diverifikasi,2025-09-08 01:46:00
+LP-0045,2025-09-09,14:35:00,1.496712,124.956703,Dimembe,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-09-09 14:35:00
+LP-0097,2025-09-12,09:42:00,1.472828,124.978062,Kalawat,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-09-12 09:42:00
+LP-9005,2025-09-14,16:45:00,1.415,124.987,Airmadidi,"Api di semak, lat lon tertukar",Sedang,Valid,2025-09-14 16:45:00
+LP-0083,2025-09-15,04:07:00,1.583956,124.952464,Kauditan,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Palsu,2025-09-15 04:07:00
+LP-0106,2025-09-15,19:25:00,1.516349,124.928122,Dimembe,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Belum Diverifikasi,2025-09-15 19:25:00
+LP-0117,2025-09-21,05:15:00,1.687328,125.04071,Likupang,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-09-21 05:15:00
+LP-0057,2025-09-24,11:16:00,1.609803,124.777478,Wori,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-09-24 11:16:00
+LP-0109,2025-09-25,09:11:00,1.430787,124.967511,Airmadidi,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Valid,2025-09-25 09:11:00
+LP-0009,2025-09-26,22:07:00,1.588099,124.982048,Kauditan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-09-26 22:07:00
+LP-0023,2025-09-27,06:51:00,1.46064,125.043601,Lereng Klabat,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-09-27 06:51:00
+LP-0103,2025-09-27,20:16:00,1.386958,124.974286,Airmadidi,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-09-27 20:16:00
+LP-0089,2025-09-28,09:25:00,1.580998,124.961463,Kauditan,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-09-28 09:25:00
+LP-0003,2025-09-28,18:36:00,1.467968,124.941128,Talawaan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-09-28 18:36:00
+LP-0082,2025-09-30,06:46:00,1.377625,125.06509,Kema,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-09-30 06:46:00
+LP-0069,2025-09-30,09:45:00,1.570151,125.003582,Kauditan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-09-30 09:45:00
+LP-0028,2025-10-02,01:50:00,1.389367,125.043937,Kema,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-10-02 01:50:00
+LP-0073,2025-10-03,18:38:00,1.385912,125.059529,Kema,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Palsu,2025-10-03 18:38:00
+LP-0092,2025-10-04,18:47:00,1.478871,125.019555,Lereng Klabat,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-10-04 18:47:00
+LP-0062,2025-10-05,08:01:00,1.583478,124.781948,Wori,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-10-05 08:01:00
+LP-0114,2025-10-05,17:00:00,1.482299,125.015513,Lereng Klabat,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-10-05 17:00:00
+LP-0019,2025-10-06,05:30:00,1.481145,124.951214,Talawaan,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-10-06 05:30:00
+LP-0090,2025-10-06,08:12:00,1.375836,125.059633,Kema,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-10-06 08:12:00
+LP-0072,2025-10-06,19:39:00,1.385354,124.978106,Airmadidi,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-10-06 19:39:00
+LP-0047,2025-10-10,01:21:00,1.582605,124.784972,Wori,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Belum Diverifikasi,2025-10-10 01:21:00
+LP-0061,2025-10-10,05:47:00,1.461351,124.956554,Talawaan,"Terlihat api di lereng bukit, asap sedang",Sedang,Valid,2025-10-10 05:47:00
+LP-0100,2025-10-10,21:06:00,1.370903,125.058021,Kema,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-10-10 21:06:00
+LP-0065,2025-10-11,23:45:00,1.352009,125.049968,Kema,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-10-11 23:45:00
+LP-0049,2025-10-12,06:02:00,1.491487,124.944194,Dimembe,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Belum Diverifikasi,2025-10-12 06:02:00
+LP-0011,2025-10-12,10:46:00,1.452648,124.966525,Talawaan,"Api menjalar cepat di kebun kelapa, tidak bisa dipadamkan warga",Tinggi,Valid,2025-10-12 10:46:00
+LP-0099,2025-10-12,19:12:00,1.390111,124.971891,Airmadidi,Api unggun kecil di pinggir kebun,Rendah,Belum Diverifikasi,2025-10-12 19:12:00
+LP-0051,2025-10-13,15:42:00,1.695643,125.069706,Likupang,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-10-13 15:42:00
+LP-0041,2025-10-13,18:55:00,1.476503,125.059636,Lereng Klabat,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-10-13 18:55:00
+LP-0113,2025-10-14,00:02:00,1.371704,125.05653,Kema,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-10-14 00:02:00
+LP-0044,2025-10-15,09:26:00,1.466413,124.974849,Kalawat,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-10-15 09:26:00
+LP-0053,2025-10-16,18:18:00,1.438356,125.055922,Lereng Klabat,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-10-16 18:18:00
+LP-0068,2025-10-16,21:45:00,1.59666,124.979076,Kauditan,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-10-16 21:45:00
+LP-0005,2025-10-17,11:44:00,1.382285,125.069189,Kema,Api unggun kecil di pinggir kebun,Rendah,Valid,2025-10-17 11:44:00
+LP-0043,2025-10-18,09:00:00,1.460045,124.966326,Talawaan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-10-18 09:00:00
+LP-0016,2025-10-19,00:23:00,1.556873,125.003087,Kauditan,"Kebakaran lahan meluas mendekati rumah warga, asap pekat",Tinggi,Valid,2025-10-19 00:23:00
+LP-0050,2025-10-19,08:28:00,1.381495,125.044324,Kema,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Valid,2025-10-19 08:28:00
+LP-0030,2025-10-20,02:34:00,1.601681,124.98302,Kauditan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-10-20 02:34:00
+LP-0048,2025-10-22,13:52:00,1.614969,124.825546,Wori,"Api besar membakar semak dan pohon, asap hitam tebal, angin kencang",Tinggi,Belum Diverifikasi,2025-10-22 13:52:00
+LP-0036,2025-10-22,19:26:00,1.373781,125.064775,Kema,"Asap tipis dari pembersihan lahan, api kecil",Rendah,Valid,2025-10-22 19:26:00
+LP-0059,2025-10-24,05:56:00,1.362038,125.061917,Kema,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-10-24 05:56:00
+LP-0067,2025-10-25,18:42:00,1.446249,125.05499,Lereng Klabat,Pembakaran lahan kebun mulai meluas ke pinggir hutan,Sedang,Valid,2025-10-25 18:42:00
+LP-0038,2025-10-27,02:28:00,1.58727,124.98378,Kauditan,"Api di semak belukar, asap putih cukup banyak",Sedang,Valid,2025-10-27 02:28:00
+LP-0056,2025-10-27,18:22:00,1.387611,125.069482,Kema,"Warga membakar sampah kebun, api kecil terkendali",Rendah,Valid,2025-10-27 18:22:00

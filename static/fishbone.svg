@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Segoe UI,Arial,sans-serif">
+<rect width="1200" height="640" fill="white"/>
+<line x1="30" y1="320" x2="960" y2="320" stroke="#1d2733" stroke-width="4"/>
+<polygon points="960,310 985,320 960,330" fill="#1d2733"/>
+<rect x="985" y="250" width="200" height="140" rx="10" fill="#b91c1c"/>
+<text x="1085" y="282" fill="white" font-size="14" font-weight="700" text-anchor="middle">Keterlambatan respons</text>
+<text x="1085" y="304" fill="white" font-size="14" font-weight="700" text-anchor="middle">Damkar Minahasa Utara</text>
+<text x="1085" y="326" fill="white" font-size="14" font-weight="700" text-anchor="middle">pada laporan karhutla</text>
+<text x="1085" y="348" fill="white" font-size="14" font-weight="700" text-anchor="middle">(info tidak akurat,</text>
+<text x="1085" y="370" fill="white" font-size="14" font-weight="700" text-anchor="middle">lokasi tak presisi)</text>
+<rect x="160" y="58" width="140" height="32" rx="6" fill="#1d2733"/>
+<text x="230" y="79" fill="white" font-size="15" font-weight="700" text-anchor="middle">Manusia</text>
+<line x1="230" y1="90" x2="320" y2="320" stroke="#1d2733" stroke-width="3"/>
+<line x1="188" y1="136" x2="248" y2="136" stroke="#6b7785" stroke-width="1.5"/>
+<text x="184" y="140" font-size="12.5" text-anchor="end" fill="#1d2733">Warga panik, informasi tidak jelas</text>
+<line x1="206" y1="182" x2="266" y2="182" stroke="#6b7785" stroke-width="1.5"/>
+<text x="202" y="186" font-size="12.5" text-anchor="end" fill="#1d2733">Laporan palsu / iseng</text>
+<line x1="224" y1="228" x2="284" y2="228" stroke="#6b7785" stroke-width="1.5"/>
+<text x="220" y="232" font-size="12.5" text-anchor="end" fill="#1d2733">Pelapor tak tahu lokasi presisi</text>
+<line x1="242" y1="274" x2="302" y2="274" stroke="#6b7785" stroke-width="1.5"/>
+<text x="238" y="278" font-size="12.5" text-anchor="end" fill="#1d2733">Operator kewalahan saat ramai</text>
+<rect x="440" y="58" width="140" height="32" rx="6" fill="#1d2733"/>
+<text x="510" y="79" fill="white" font-size="15" font-weight="700" text-anchor="middle">Metode</text>
+<line x1="510" y1="90" x2="600" y2="320" stroke="#1d2733" stroke-width="3"/>
+<line x1="468" y1="136" x2="528" y2="136" stroke="#6b7785" stroke-width="1.5"/>
+<text x="464" y="140" font-size="12.5" text-anchor="end" fill="#1d2733">Verifikasi manual memakan waktu</text>
+<line x1="486" y1="182" x2="546" y2="182" stroke="#6b7785" stroke-width="1.5"/>
+<text x="482" y="186" font-size="12.5" text-anchor="end" fill="#1d2733">Tidak ada SOP triase keparahan</text>
+<line x1="504" y1="228" x2="564" y2="228" stroke="#6b7785" stroke-width="1.5"/>
+<text x="500" y="232" font-size="12.5" text-anchor="end" fill="#1d2733">Lapor via telepon, tanpa foto</text>
+<line x1="522" y1="274" x2="582" y2="274" stroke="#6b7785" stroke-width="1.5"/>
+<text x="518" y="278" font-size="12.5" text-anchor="end" fill="#1d2733">Tidak ada deteksi laporan ganda</text>
+<rect x="720" y="58" width="140" height="32" rx="6" fill="#1d2733"/>
+<text x="790" y="79" fill="white" font-size="15" font-weight="700" text-anchor="middle">Lingkungan</text>
+<line x1="790" y1="90" x2="880" y2="320" stroke="#1d2733" stroke-width="3"/>
+<line x1="748" y1="136" x2="808" y2="136" stroke="#6b7785" stroke-width="1.5"/>
+<text x="744" y="140" font-size="12.5" text-anchor="end" fill="#1d2733">Kemarau &amp; angin kencang</text>
+<line x1="766" y1="182" x2="826" y2="182" stroke="#6b7785" stroke-width="1.5"/>
+<text x="762" y="186" font-size="12.5" text-anchor="end" fill="#1d2733">Medan sulit (lereng Klabat)</text>
+<line x1="784" y1="228" x2="844" y2="228" stroke="#6b7785" stroke-width="1.5"/>
+<text x="780" y="232" font-size="12.5" text-anchor="end" fill="#1d2733">Semak/kebun mudah terbakar</text>
+<line x1="802" y1="274" x2="862" y2="274" stroke="#6b7785" stroke-width="1.5"/>
+<text x="798" y="278" font-size="12.5" text-anchor="end" fill="#1d2733">Akses jalan sempit &amp; jauh</text>
+<rect x="160" y="550" width="140" height="32" rx="6" fill="#1d2733"/>
+<text x="230" y="571" fill="white" font-size="15" font-weight="700" text-anchor="middle">Mesin / Teknologi</text>
+<line x1="230" y1="550" x2="320" y2="320" stroke="#1d2733" stroke-width="3"/>
+<line x1="188" y1="504" x2="248" y2="504" stroke="#6b7785" stroke-width="1.5"/>
+<text x="184" y="508" font-size="12.5" text-anchor="end" fill="#1d2733">Saluran telepon sering sibuk</text>
+<line x1="206" y1="458" x2="266" y2="458" stroke="#6b7785" stroke-width="1.5"/>
+<text x="202" y="462" font-size="12.5" text-anchor="end" fill="#1d2733">Tidak ada koordinat GPS otomatis</text>
+<line x1="224" y1="412" x2="284" y2="412" stroke="#6b7785" stroke-width="1.5"/>
+<text x="220" y="416" font-size="12.5" text-anchor="end" fill="#1d2733">Sinyal lemah di area hutan</text>
+<line x1="242" y1="366" x2="302" y2="366" stroke="#6b7785" stroke-width="1.5"/>
+<text x="238" y="370" font-size="12.5" text-anchor="end" fill="#1d2733">Tidak ada dashboard terpusat</text>
+<rect x="440" y="550" width="140" height="32" rx="6" fill="#1d2733"/>
+<text x="510" y="571" fill="white" font-size="15" font-weight="700" text-anchor="middle">Data</text>
+<line x1="510" y1="550" x2="600" y2="320" stroke="#1d2733" stroke-width="3"/>
+<line x1="468" y1="504" x2="528" y2="504" stroke="#6b7785" stroke-width="1.5"/>
+<text x="464" y="508" font-size="12.5" text-anchor="end" fill="#1d2733">Data historis tidak terstruktur</text>
+<line x1="486" y1="458" x2="546" y2="458" stroke="#6b7785" stroke-width="1.5"/>
+<text x="482" y="462" font-size="12.5" text-anchor="end" fill="#1d2733">Tidak ada peta rawan karhutla</text>
+<line x1="504" y1="412" x2="564" y2="412" stroke="#6b7785" stroke-width="1.5"/>
+<text x="500" y="416" font-size="12.5" text-anchor="end" fill="#1d2733">Foto buram / malam hari</text>
+<line x1="522" y1="366" x2="582" y2="366" stroke="#6b7785" stroke-width="1.5"/>
+<text x="518" y="370" font-size="12.5" text-anchor="end" fill="#1d2733">Format laporan tidak baku</text>
+<rect x="720" y="550" width="140" height="32" rx="6" fill="#1d2733"/>
+<text x="790" y="571" fill="white" font-size="15" font-weight="700" text-anchor="middle">Manajemen</text>
+<line x1="790" y1="550" x2="880" y2="320" stroke="#1d2733" stroke-width="3"/>
+<line x1="748" y1="504" x2="808" y2="504" stroke="#6b7785" stroke-width="1.5"/>
+<text x="744" y="508" font-size="12.5" text-anchor="end" fill="#1d2733">Pos Damkar terbatas &amp; tersebar</text>
+<line x1="766" y1="458" x2="826" y2="458" stroke="#6b7785" stroke-width="1.5"/>
+<text x="762" y="462" font-size="12.5" text-anchor="end" fill="#1d2733">Koordinasi BPBD-Damkar lambat</text>
+<line x1="784" y1="412" x2="844" y2="412" stroke="#6b7785" stroke-width="1.5"/>
+<text x="780" y="416" font-size="12.5" text-anchor="end" fill="#1d2733">Armada &amp; personel terbatas</text>
+<line x1="802" y1="366" x2="862" y2="366" stroke="#6b7785" stroke-width="1.5"/>
+<text x="798" y="370" font-size="12.5" text-anchor="end" fill="#1d2733">Edukasi masyarakat minim</text>
+</svg>

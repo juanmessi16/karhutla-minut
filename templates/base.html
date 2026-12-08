@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Karhutla Minut{% endblock %} – Sistem Pelaporan Karhutla Minahasa Utara</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+<nav><span class="logo">🔥 Karhutla Minut</span>
+<a href="/" class="{{ 'on' if request.path=='/' }}">Lapor</a>
+<a href="/dashboard" class="{{ 'on' if request.path=='/dashboard' }}">Dashboard Damkar</a>
+<a href="/dataset" class="{{ 'on' if request.path=='/dataset' }}">Dataset</a>
+<a href="/rca" class="{{ 'on' if request.path=='/rca' }}">RCA &amp; Fishbone</a>
+<a href="/kegagalan-ai" class="{{ 'on' if request.path=='/kegagalan-ai' }}">Kegagalan AI</a></nav>
+<main>{% block content %}{% endblock %}</main></body></html>

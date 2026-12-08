@@ -1,0 +1,49 @@
+{% extends "base.html" %}{% block title %}Lapor Kebakaran{% endblock %}
+{% block content %}
+<h1>Laporkan Kebakaran Hutan / Lahan</h1>
+<p class="muted">Laporan diteruskan otomatis ke Pemadam Kebakaran Kabupaten Minahasa Utara beserta titik koordinat dan waktu laporan. Mesin analisis: <b>{{ mode }}</b>.</p>
+<div class="grid g2">
+<form id="f" class="card" enctype="multipart/form-data">
+  <div class="warn" id="gpsbox">📍 Meminta izin lokasi…</div>
+  <div class="row"><div><label>Latitude</label><input name="lat" id="lat" readonly></div>
+  <div><label>Longitude</label><input name="lon" id="lon" readonly></div></div>
+  <label><input type="checkbox" id="manual" style="width:auto"> Ubah koordinat manual (mode demo / GPS gagal)</label>
+  <div class="row" id="presets" style="display:none;margin-top:6px">
+    <button type="button" class="sec" data-p="1.4150,124.9870">Airmadidi</button>
+    <button type="button" class="sec" data-p="1.4667,125.0333">Lereng Klabat</button>
+    <button type="button" class="sec" data-p="1.6700,125.0400">Likupang</button>
+    <button type="button" class="sec" data-p="1.4930,124.8413">Manado (di luar)</button>
+    <button type="button" class="sec" data-p="-6.2088,106.8456">Jakarta (di luar)</button></div>
+  <label>Waktu laporan</label><input id="waktu" readonly>
+  <label>Foto kejadian *</label><input type="file" name="photo" id="photo" accept="image/*" capture="environment" required>
+  <label>Deskripsi kejadian</label><textarea name="description" rows="3" placeholder="Contoh: api membakar semak di dekat kebun, asap tebal, angin kencang"></textarea>
+  <div class="row"><div><label>Nama pelapor</label><input name="name"></div><div><label>No. HP / WhatsApp</label><input name="phone"></div></div>
+  <p><button id="btn">🚨 Kirim Laporan ke Damkar</button></p>
+</form>
+<div>
+  <div class="card result" id="res"><h3>Hasil Analisis</h3><p id="rbadge"></p>
+    <div class="xai"><b>Explainable AI:</b> <span id="rxai"></span></div>
+    <div class="rec"><b>Rekomendasi tindakan:</b> <span id="rrec"></span></div><p class="muted" id="rmeta"></p></div>
+  <div class="card"><h3>Petunjuk</h3><ul class="muted"><li>Aktifkan GPS &amp; izinkan lokasi di browser.</li>
+  <li>Foto harus memperlihatkan api/asap dengan jelas.</li><li>Laporan palsu akan dicatat. Jangan laporkan kebakaran di luar Minahasa Utara.</li>
+  <li>Darurat? Hubungi juga 113 (Damkar).</li></ul></div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+setInterval(()=>{$('waktu').value=new Date().toLocaleString('id-ID')},1000);
+function setPos(la,lo,msg){$('lat').value=(+la).toFixed(6);$('lon').value=(+lo).toFixed(6);$('gpsbox').textContent=msg}
+if(navigator.geolocation){navigator.geolocation.getCurrentPosition(
+ p=>setPos(p.coords.latitude,p.coords.longitude,`📍 Lokasi terdeteksi (akurasi ±${Math.round(p.coords.accuracy)} m)`),
+ e=>{$('gpsbox').textContent='⚠️ GPS gagal: '+e.message+'. Centang "Ubah koordinat manual".'},{enableHighAccuracy:true,timeout:15000});
+}else{$('gpsbox').textContent='⚠️ Browser tidak mendukung geolokasi.'}
+$('manual').onchange=e=>{$('lat').readOnly=$('lon').readOnly=!e.target.checked;$('presets').style.display=e.target.checked?'flex':'none'};
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const[a,o]=b.dataset.p.split(',');setPos(a,o,'📍 Koordinat manual (mode demo)')});
+$('f').onsubmit=async e=>{e.preventDefault();$('btn').disabled=true;$('btn').textContent='⏳ Menganalisis…';
+ try{const r=await fetch('/api/report',{method:'POST',body:new FormData($('f'))});const j=await r.json();
+  if(!j.ok){alert(j.error);return}
+  $('res').style.display='block';$('rbadge').innerHTML=`<span class="badge b-${j.status}">${j.label}</span> Laporan #${j.id}`;
+  $('rxai').textContent=j.xai;$('rrec').textContent=j.recommendation;
+  $('rmeta').textContent=`Sumber analisis: ${j.source}. ${j.notified?'✅ Telah diteruskan ke Damkar.':''}`;
+  $('res').scrollIntoView({behavior:'smooth'});
+ }catch(err){alert('Gagal mengirim: '+err)}finally{$('btn').disabled=false;$('btn').textContent='🚨 Kirim Laporan ke Damkar'}};
+</script>{% endblock %}
